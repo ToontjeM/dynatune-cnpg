@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="Layer_2" data-name="Layer 2" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 141.13 138.79">
+  <defs>
+    <style>
+      .cls-1, .cls-2, .cls-3 {
+        fill: none;
+      }
+
+      .cls-2 {
+        stroke-linecap: round;
+        stroke-linejoin: round;
+      }
+
+      .cls-2, .cls-3 {
+        stroke: #28495a;
+        stroke-width: 4px;
+      }
+
+      .cls-4 {
+        fill: #28495a;
+      }
+
+      .cls-3 {
+        stroke-miterlimit: 10;
+      }
+    </style>
+  </defs>
+  <g id="Layer_1-2" data-name="Layer 1">
+    <g>
+      <g id="IBM_machine_learning_for_z_OS" data-name="IBM machine learning for z/OS">
+        <path id="ibm--granite" class="cls-2" d="M127.13,40.5v64.29l-56,30-56-30V40.5l56-25.71,56,25.71ZM15.13,40.5l56,25.71,56-25.71M71.13,134.79v-68.57"/>
+        <rect id="Transparent_Rectangle" data-name="Transparent Rectangle" class="cls-1" x="7.13" y="10.79" width="128" height="128"/>
+      </g>
+      <circle class="cls-3" cx="135.13" cy="36.21" r="4"/>
+      <circle class="cls-4" cx="135.13" cy="108.79" r="4"/>
+      <circle class="cls-3" cx="6" cy="108.79" r="4"/>
+      <circle class="cls-4" cx="6" cy="36.21" r="4"/>
+      <circle class="cls-3" cx="71.13" cy="6" r="4"/>
+    </g>
+  </g>
+</svg>

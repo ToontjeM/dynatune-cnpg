@@ -1,0 +1,13 @@
+# 1 control plane and 3 nodes for PostgreSQL: one instance of a 3-node cluster per node, one per "availability zone".
+kind: Cluster
+apiVersion: kind.x-k8s.io/v1alpha4
+nodes:
+  - role: control-plane
+  - role: worker
+    labels: { workload: postgres, topology.kubernetes.io/zone: zone-a }
+    extraPortMappings:
+      - { containerPort: 30432, hostPort: 15433, listenAddress: "127.0.0.1" }
+  - role: worker
+    labels: { workload: postgres, topology.kubernetes.io/zone: zone-b }
+  - role: worker
+    labels: { workload: postgres, topology.kubernetes.io/zone: zone-c }

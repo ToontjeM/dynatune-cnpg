@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="Layer_2" data-name="Layer 2" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128">
+  <defs>
+    <style>
+      .cls-1, .cls-2, .cls-3 {
+        fill: none;
+      }
+
+      .cls-2 {
+        stroke-linejoin: round;
+      }
+
+      .cls-2, .cls-3 {
+        stroke: #28495a;
+        stroke-width: 4px;
+      }
+
+      .cls-4 {
+        fill: #28495a;
+      }
+
+      .cls-3 {
+        stroke-miterlimit: 10;
+      }
+    </style>
+  </defs>
+  <g id="Layer_1-2" data-name="Layer 1">
+    <g id="Accelerating_transformation" data-name="Accelerating transformation">
+      <g id="accelerating-transformation">
+        <g id="Access_management" data-name="Access management">
+          <g id="Ad_tech" data-name="Ad tech">
+            <circle class="cls-4" cx="72" cy="44" r="1.44"/>
+            <circle class="cls-4" cx="64" cy="44" r="1.44"/>
+            <circle class="cls-4" cx="56" cy="44" r="1.44"/>
+            <circle class="cls-4" cx="48" cy="44" r="1.44"/>
+            <circle class="cls-4" cx="39.46" cy="44.66" r="1.44"/>
+            <circle class="cls-4" cx="32.6" cy="48.71" r="1.44"/>
+            <circle class="cls-4" cx="28.57" cy="55.66" r="1.44"/>
+            <circle class="cls-4" cx="28" cy="64" r="1.44"/>
+            <circle class="cls-4" cx="28" cy="72" r="1.44"/>
+          </g>
+          <g id="Active_server" data-name="Active server">
+            <circle class="cls-4" cx="84" cy="56" r="1.44"/>
+            <circle class="cls-4" cx="84" cy="64" r="1.44"/>
+            <circle class="cls-4" cx="84" cy="72" r="1.44"/>
+            <circle class="cls-4" cx="84" cy="80" r="1.44"/>
+            <circle class="cls-4" cx="83.36" cy="88.29" r="1.44"/>
+            <circle class="cls-4" cx="79.22" cy="95.41" r="1.44"/>
+            <circle class="cls-4" cx="72.24" cy="99.47" r="1.44"/>
+            <circle class="cls-4" cx="64" cy="100" r="1.44"/>
+            <circle class="cls-4" cx="56" cy="100" r="1.44"/>
+          </g>
+        </g>
+        <polyline class="cls-3" points="108 4 124 4 124 20"/>
+        <path class="cls-2" d="M48,92v32H4v-44h32M124,4L4,124M99.45,17.7c-5.61-3.61-12.28-5.7-19.45-5.7-15.67,0-29.01,10.02-33.95,24M92,81.95c13.98-4.94,24-18.28,24-33.95,0-7.15-2.09-13.82-5.69-19.42"/>
+      </g>
+      <rect id="Transparent_Rectangle" data-name="Transparent Rectangle" class="cls-1" width="128" height="128"/>
+    </g>
+  </g>
+</svg>
